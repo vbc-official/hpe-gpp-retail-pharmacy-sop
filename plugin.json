@@ -1,0 +1,17 @@
+{
+  "name": "hpe-gpp-retail-pharmacy-sop",
+  "displayName": "Chuẩn hóa bộ SOP vận hành Nhà thuốc đạt chuẩn Thực hành tốt (GPP)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hpe-gpp-retail-pharmacy-sop",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn hóa bộ SOP vận hành Nhà thuốc đạt chuẩn Thực hành tốt (GPP) - Xây dựng hệ thống Quy trình thao tác chuẩn (SOP) và hồ sơ pháp lý vận hành Nhà thuốc bán | AI Skill Y tế & Giáo dục",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hpe-gpp-retail-pharmacy-sop cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hpe-gpp-retail-pharmacy-sop"
+  ]
+}
